@@ -1,0 +1,14 @@
+# Python関連
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Mac関連
+.DS_Store
+
+# PyInstaller（アプリ化）関連
+build/
+dist/
+*.spec
